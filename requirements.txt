@@ -1,0 +1,8 @@
+langchain>=0.3.0
+langchain-groq>=0.1.0
+langchain-astradb>=0.6.0
+langchain-openai>=0.0.30
+sentence-transformers>=2.2.2
+pypdf>=3.10.0
+python-dotenv>=1.0.1
+tqdm

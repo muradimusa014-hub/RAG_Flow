@@ -1,0 +1,30 @@
+# Virtual env
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local vector DB (FAISS)
+local_vectorstore/
+local_index/
+index.faiss
+index.pkl
+
+# Env / secrets
+.env
+.env.local
+.env.*.backup
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+.env

@@ -1,0 +1,19 @@
+
+Abstract
+This work presents a Retrieval-Augmented Generation (RAG) chatbot for Python learning, leveraging ChromaDB, Sentence Transformers, and Google Gemini 1.5 Flash LLM. The system ingests a Python tutorial PDF, semantically embeds its content, and enables users to query the document interactively. The chatbot retrieves relevant context and augments LLM responses, providing accurate, context-aware answers. We detail the architecture, methodology, and evaluation of retrieval and chunking strategies, demonstrating the effectiveness of RAG for educational applications.
+
+Key contributions
+A modular RAG pipeline for PDF-to-chat tutoring.
+Trade-off analysis of embedding models and vector stores.
+Chunking & overlap strategies tuned for programming docs.
+Safety and provenance measures to reduce hallucinations and leak of sensitive content.
+Evaluation showing improved answer accuracy when retrieval is used.
+Installation & Usage
+Requirements:
+
+Python 3.8+
+Streamlit
+ChromaDB
+Sentence Transformers
+Google Gemini API Key
+
